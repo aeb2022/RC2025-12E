@@ -8,7 +8,7 @@
 <body>
 
 <h1>Gestão de Alunos</h1>
-<p><a href="index.php?acao=adicionar">➕ Adicionar novo aluno</a></p>
+<p><a href="index.php?acao=adicionar"> - Adicionar novo aluno</a></p>
 <hr>
 
 <?php
