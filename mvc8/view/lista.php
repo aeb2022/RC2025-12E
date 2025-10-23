@@ -21,7 +21,7 @@ if (!empty($_GET['mensagem'])) {
 <?php
 if (!empty($alunos)) {
     foreach ($alunos as $a) {
-        echo "<li>{$a['id']} - " . htmlspecialchars($a['nome']) . "</li>";
+        echo "<li>" . htmlspecialchars($a['nome']) . "</li>";
     }
 } else {
     echo "<li><em>Não há alunos registados.</em></li>";
